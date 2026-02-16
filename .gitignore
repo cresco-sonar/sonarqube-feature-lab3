@@ -1,0 +1,8 @@
+node_modules
+public/main.js
+src/.*.ts
+.DS_Store
+*.log
+.firebase/*
+.firebase_emulator_data/*
+dist/
